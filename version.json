@@ -1,33 +1,18 @@
 {
     "mandatory": false,
-    "version": "1.0.11.7",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.7/EP-Update-v1.0.11.7-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.7/EP-Launcher-Setup-v1.0.9-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.11.7",
+    "version": "1.0.11.8",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.8/EP-Update-v1.0.11.8-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.8/EP-Launcher-Setup-v1.0.9-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.11.8",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-11-28",
+    "publishedAt": "2026-11-29",
     "notes": [
-        "Nueva: Imágenes de soporte en compras: carga, consulta y quita las fotos de la factura o remisión del proveedor desde Consultar documentos o al crear la compra, con visor a pantalla completa.",
-        "Nueva: Imágenes de soporte también en movimientos de caja, pagos a proveedores, devoluciones de compra y asientos contables manuales.",
-        "Nueva: Configuración > Gestión documental: define por tipo de documento si las imágenes de soporte están desactivadas, son opcionales u obligatorias.",
-        "Nueva: Recepciones parciales de pedidos de compra: un pedido puede recibirse en varias compras y queda en estado Parcial hasta completarse.",
-        "Nueva: Informes \"Detalle de compras por artículo\" y \"Discriminación de IVA en compras\".",
-        "Nueva: Anular asientos contables manuales: se graba un contraasiento con fecha de hoy y se conserva el original.",
-        "Nueva: Exportar a Excel los movimientos de los documentos contables que muestra la consulta.",
-        "Nueva: EP Mobile aplica los permisos de usuario de EPC.",
-        "Corrección: Al anular una compra hecha desde un pedido, lo recibido vuelve a quedar pendiente en el pedido.",
-        "Corrección: La tarifa de IVA en los informes de compras ya no muestra valores como \"19.01%\" por redondeo.",
-        "Corrección: Los descuentos fijos en cotizaciones se alinean correctamente con el IVA.",
-        "Corrección: Usuarios sin permiso de configuración o facturación ya no tienen errores al iniciar sesión ni al cargar la bodega en Compras, Cartera, Cotizaciones y Devoluciones.",
-        "Corrección: Cambiar la licencia o inicializar la base de datos solo se permite desde el propio servidor.",
-        "Nueva: Hakuna puede preparar borradores de asiento contable en el chat; solo se graban cuando pulsas Grabar.",
-        "Mejora: Hakuna puede consultar los dos informes de compras nuevos.",
-        "Mejora: Hakuna sabe explicar las imágenes de soporte, las recepciones parciales y la anulación de asientos.",
-        "Migración (V1_0_11_7_001, V1_0_11_7_002, V1_0_11_7_003): Agrega las tablas de imágenes de soporte y la configuración de gestión documental.",
-        "Migración (V1_0_11_7_200): Agrega el estado Parcial y la cantidad recibida a los pedidos de compra, y vincula las compras con su pedido."
+        "Mejora: En Minimarket puedes mostrar u ocultar el panel de favoritos; con el panel oculto, la venta aprovecha el espacio y muestra más controles del producto en cada línea.",
+        "Corrección: Los productos traídos desde un respaldo SQL quedan con su fila de inventario en cero en cada bodega.",
+        "Corrección: La distribución de columnas de Minimarket se ajusta correctamente al mostrar u ocultar los favoritos."
     ],
     "launcher": {
         "version": "1.0.9",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.7/EP-Launcher-Update-v1.0.9-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.8/EP-Launcher-Update-v1.0.9-win-x64.zip"
     }
 }
