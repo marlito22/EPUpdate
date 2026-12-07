@@ -1,18 +1,39 @@
 {
     "mandatory": false,
-    "version": "1.0.11.8",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.8/EP-Update-v1.0.11.8-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.8/EP-Launcher-Setup-v1.0.9-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.11.8",
+    "version": "1.0.11.9",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.9/EP-Update-v1.0.11.9-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.9/EP-Launcher-Setup-v1.0.9-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.11.9",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-11-29",
+    "publishedAt": "2026-12-07",
     "notes": [
-        "Mejora: En Minimarket puedes mostrar u ocultar el panel de favoritos; con el panel oculto, la venta aprovecha el espacio y muestra más controles del producto en cada línea.",
-        "Corrección: Los productos traídos desde un respaldo SQL quedan con su fila de inventario en cero en cada bodega.",
-        "Corrección: La distribución de columnas de Minimarket se ajusta correctamente al mostrar u ocultar los favoritos."
+        "Nueva: Impuesto nacional al consumo de bolsas plásticas en facturación: valor por bolsa configurable, opción de que la empresa lo asuma y bolsas automáticas por factura; se refleja en la contabilidad y en la factura electrónica.",
+        "Nueva: Catálogo de tributos con su código DIAN y pantalla de configuración.",
+        "Nueva: Impuesto al costo en compras, pedidos de compra y devoluciones de compra, que se suma al costo del producto.",
+        "Nueva: Permisos para modificar el precio y el descuento al facturar.",
+        "Nueva: Sincronización de catálogos desde la empresa principal en multiempresa.",
+        "Nueva: Importación de productos con precios y costos con IVA incluido, y hacia varias empresas vinculadas.",
+        "Nueva: Informes \"Catálogo comercial de productos\", \"Catálogo administrativo de productos\", \"Resultado de movimientos\" y \"Auditoría de compras por factura\".",
+        "Nueva: Opción en Configuración de facturación para completar automáticamente el saldo pendiente en el primer pago de una factura.",
+        "Nueva: Temas visuales \"Vista a la Tierra\" y \"Bosque tecnología\" (claro y oscuro).",
+        "Mejora: Los informes de auditoría y de detalle de ventas y compras por artículo traen más información en PDF y Excel.",
+        "Mejora: El panel de inicio de EP Mobile es más completo.",
+        "Mejora: Las sugerencias de productos en las cotizaciones de EP Mobile muestran el costo.",
+        "Corrección: El catálogo comercial de productos en Excel ya no falla cuando algún producto tiene imagen.",
+        "Corrección: El consumidor final queda con sus datos DIAN completos para la factura electrónica.",
+        "Nueva: Hakuna puede preparar clientes, proveedores y productos (con foto) desde el chat; solo se graban cuando pulsas Grabar.",
+        "Mejora: Los productos que Hakuna prepara en una misma respuesta se revisan y graban juntos en una sola tarjeta.",
+        "Mejora: Los adjuntos del chat se conservan en el servidor.",
+        "Mejora: Hakuna no prepara borradores para identificaciones anuladas.",
+        "Migración (V1_0_11_9_001 a V1_0_11_9_003): Configuración y registro del impuesto a las bolsas plásticas y su cuenta por pagar.",
+        "Migración (V1_0_11_9_004 y V1_0_11_9_005): Datos DIAN del consumidor final y código DIAN de los tributos.",
+        "Migración (V1_0_11_9_006, V1_0_11_9_007 y V1_0_11_9_009): Impuesto al costo en compras, devoluciones, pedidos de compra, productos e historial de costos.",
+        "Migración (V1_0_11_9_008): Permisos para modificar precio y descuento al facturar.",
+        "Migración (V1_0_11_9_200): Opción para completar el saldo pendiente al pagar una factura.",
+        "Migración (V1_0_11_9_201): Empresa principal en la configuración multiempresa."
     ],
     "launcher": {
         "version": "1.0.9",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.8/EP-Launcher-Update-v1.0.9-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.11.9/EP-Launcher-Update-v1.0.9-win-x64.zip"
     }
 }
