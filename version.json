@@ -12,7 +12,7 @@
         "Nueva: Los movimientos se contabilizan en el momento en que se guardan.",
         "Nueva: Fecha de la factura del proveedor en Compras, separada de la fecha de la compra; no admite fechas futuras y se activa en Configuración (desactivada por defecto).",
         "Nueva: Recurso \"Tallas\" en Configuración para mostrar el botón Tallas al crear productos (desactivado por defecto).",
-        "Nueva: Nueva web de EP en el navegador (React), más rápida; por ahora trae inicio de sesión y clientes.",
+        "Nueva: Nueva web de EP en el navegador (React), más rápida, con los mismos módulos de la web anterior.",
         "Mejora: El visor de asientos contables muestra el tercero de cada línea.",
         "Mejora: El informe de ventas por medio de pago muestra el descuento de cada factura en PDF y Excel.",
         "Mejora: El resumen de ventas de caja no cuenta los gastos a crédito.",
