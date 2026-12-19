@@ -1,27 +1,26 @@
 {
     "mandatory": false,
-    "version": "1.0.12.3",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.3/EP-Update-v1.0.12.3-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.3/EP-Launcher-Setup-v1.0.10-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.3",
+    "version": "1.0.12.4",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.4/EP-Update-v1.0.12.4-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.4/EP-Launcher-Setup-v1.0.10-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.4",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-12-18T16:24:01-05:00",
+    "publishedAt": "2026-12-19T16:09:31-05:00",
     "notes": [
-        "Nueva: Tallas al crear un producto: el botón Tallas graba un producto independiente por cada talla marcada, con la talla al final del nombre y del código de barras.",
-        "Nueva: Módulo Consulta de existencias, para buscar un producto y ver su existencia y precio de venta por bodega.",
-        "Nueva: Las etiquetas de inventario pueden mostrar la fecha de compra y el total de inventario.",
-        "Nueva: Los conceptos de caja propios del sistema se pueden activar o desactivar (sin renombrarlos).",
-        "Mejora: Las facturas pagadas con un medio de pago marcado como \"siempre electrónica\" van siempre a la DIAN, aunque superen el valor límite o no les toque por la frecuencia de cada N facturas, y no cuentan para esa frecuencia.",
-        "Mejora: El listado de productos carga por páginas, con opción de cargar más o mostrar todos.",
-        "Mejora: Los listados de facturas y compras se pueden consultar por rango de fechas.",
-        "Mejora: La facturación aplica desde el inicio las mismas reglas de IVA, redondeo, bolsas y cliente predeterminado que el servidor.",
-        "Mejora: Roles y permisos muestra los permisos agrupados.",
-        "Mejora: Los medios de pago inactivos ya no aparecen en caja.",
-        "Nueva: Hakuna prepara tallas nuevas para los productos; solo se crean cuando pulsas Grabar.",
-        "Mejora: El manual de Hakuna explica las tallas al crear productos."
+        "Nueva: Gastos de caja a crédito: un gasto pagado con un medio de pago a crédito no mueve dinero de la caja y queda como cuenta por pagar al proveedor, con sus días de plazo.",
+        "Nueva: Los conceptos contables manuales aparecen como conceptos de caja (gastos u otros ingresos), con su cuenta contable.",
+        "Nueva: Los movimientos se contabilizan en el momento en que se guardan.",
+        "Nueva: Fecha de la factura del proveedor en Compras, separada de la fecha de la compra; no admite fechas futuras y se activa en Configuración (desactivada por defecto).",
+        "Nueva: Recurso \"Tallas\" en Configuración para mostrar el botón Tallas al crear productos (desactivado por defecto).",
+        "Nueva: Nueva web de EP en el navegador (React), más rápida; por ahora trae inicio de sesión y clientes.",
+        "Mejora: El visor de asientos contables muestra el tercero de cada línea.",
+        "Mejora: El informe de ventas por medio de pago muestra el descuento de cada factura en PDF y Excel.",
+        "Mejora: El resumen de ventas de caja no cuenta los gastos a crédito.",
+        "Mejora: La factura, el documento soporte y la caja usan la misma regla para saber si una forma de pago es a crédito.",
+        "Mejora: Después de actualizar, el navegador carga siempre la web nueva."
     ],
     "launcher": {
         "version": "1.0.10",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.3/EP-Launcher-Update-v1.0.10-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.4/EP-Launcher-Update-v1.0.10-win-x64.zip"
     }
 }
