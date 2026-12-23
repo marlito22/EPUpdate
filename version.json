@@ -1,29 +1,25 @@
 {
     "mandatory": false,
-    "version": "1.0.12.5",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.5/EP-Update-v1.0.12.5-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.5/EP-Launcher-Setup-v1.0.10-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.5",
+    "version": "1.0.12.6",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.6/EP-Update-v1.0.12.6-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.6/EP-Launcher-Setup-v1.0.10-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.6",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-12-23T07:03:02-05:00",
+    "publishedAt": "2026-12-23T18:39:30-05:00",
     "notes": [
-        "Nueva: EP Web permite registrar pagos de clientes, proveedores y empleados con abono a sus documentos pendientes.",
-        "Nueva: EP Web permite registrar movimientos de caja: entradas, salidas, anticipos y documentos soporte, con fotos del soporte.",
-        "Nueva: En EP Web se puede llenar un cliente o proveedor nuevo con la foto de su documento (requiere la suscripción de IA).",
-        "Nueva: Las facturas se pueden enviar por correo o WhatsApp y reimprimir desde EP Web.",
-        "Nueva: EP Web tiene temas visuales con los colores y fondos de la empresa.",
-        "Nueva: Documento soporte a proveedores del exterior, según la ciudad del proveedor.",
-        "Nueva: Catálogo de ciudades de Estados Unidos para la ubicación de los terceros.",
-        "Mejora: Las compras y los asientos manuales no se pueden registrar con fecha de un periodo contable cerrado.",
-        "Mejora: Al anular un pago también se reversa su asiento contable.",
-        "Mejora: Se retiró código y procedimientos de base de datos que ya no se usaban.",
-        "Corrección: Al anular un plan separe, EP avisa si el servidor rechaza la anulación en lugar de darla por hecha.",
-        "Corrección: Panorama Financiero abre el módulo de Caja correctamente.",
-        "Seguridad: Crear usuarios, cambiar claves y editar roles exige el permiso de editar la configuración.",
-        "Seguridad: Cambiar los vínculos entre empresas exige ese mismo permiso, y sin él la clave de conexión no se muestra."
+        "Nueva: Nómina en EP Web: empleados, contratos, liquidación, desprendibles, nómina electrónica y configuración (según la licencia).",
+        "Nueva: Contabilidad en EP Web: registro de asientos manuales y consulta de documentos contables (según la licencia).",
+        "Nueva: Hakuna en EP Web permite varias conversaciones, adjuntar imágenes y PDF, y grabar sus borradores.",
+        "Nueva: El conteo de inventario de EP Web lee códigos con la cámara (requiere abrir la web con https en Chrome de Android).",
+        "Nueva: En EP Web se pueden agregar fotos del soporte al registrar una compra.",
+        "Nueva: Catálogo de regiones y áreas de Singapur para la ubicación de los terceros.",
+        "Mejora: La dirección del proveedor admite hasta 500 caracteres.",
+        "Mejora: \"Movimientos de caja\" ahora se llama \"Caja\" en el menú de EP Web.",
+        "Corrección: Se agregan Bogotá D.C. y los municipios del Valle del Cauca en las empresas donde faltaban.",
+        "Seguridad: Las acciones de Nómina y el envío de desprendibles por correo exigen el permiso correspondiente del usuario."
     ],
     "launcher": {
         "version": "1.0.10",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.5/EP-Launcher-Update-v1.0.10-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.6/EP-Launcher-Update-v1.0.10-win-x64.zip"
     }
 }
