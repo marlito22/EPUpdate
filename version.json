@@ -1,25 +1,30 @@
 {
     "mandatory": false,
-    "version": "1.0.12.6",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.6/EP-Update-v1.0.12.6-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.6/EP-Launcher-Setup-v1.0.10-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.6",
+    "version": "1.0.12.7",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.7/EP-Update-v1.0.12.7-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.7/EP-Launcher-Setup-v1.0.10-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.7",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-12-23T18:39:30-05:00",
+    "publishedAt": "2026-12-24",
     "notes": [
-        "Nueva: Nómina en EP Web: empleados, contratos, liquidación, desprendibles, nómina electrónica y configuración (según la licencia).",
-        "Nueva: Contabilidad en EP Web: registro de asientos manuales y consulta de documentos contables (según la licencia).",
-        "Nueva: Hakuna en EP Web permite varias conversaciones, adjuntar imágenes y PDF, y grabar sus borradores.",
-        "Nueva: El conteo de inventario de EP Web lee códigos con la cámara (requiere abrir la web con https en Chrome de Android).",
-        "Nueva: En EP Web se pueden agregar fotos del soporte al registrar una compra.",
-        "Nueva: Catálogo de regiones y áreas de Singapur para la ubicación de los terceros.",
-        "Mejora: La dirección del proveedor admite hasta 500 caracteres.",
-        "Mejora: \"Movimientos de caja\" ahora se llama \"Caja\" en el menú de EP Web.",
-        "Corrección: Se agregan Bogotá D.C. y los municipios del Valle del Cauca en las empresas donde faltaban.",
-        "Seguridad: Las acciones de Nómina y el envío de desprendibles por correo exigen el permiso correspondiente del usuario."
+        "Nueva: Contabilidad registra automáticamente los movimientos de caja de contado y los anticipos de clientes y proveedores.",
+        "Nueva: Contabilidad registra los abonos de plan separe y de entrega parcial, y los cruza con la factura.",
+        "Nueva: Contabilidad registra las remisiones de entrega parcial y las entradas, salidas, conteos y cierres de inventario con costo.",
+        "Nueva: Reglas contables en EP Web: crear, editar y eliminar (según la licencia).",
+        "Nueva: Informes contables en EP Web, en PDF y Excel: estados financieros, libros y retenciones (según la licencia).",
+        "Nueva: En EP Contable se pueden eliminar reglas contables.",
+        "Nueva: EP Web envía la factura electrónica a la DIAN al pagar y, si queda autorizada, la manda al correo del cliente. Si algo falla, muestra un aviso.",
+        "Mejora: La primera integración contable después de actualizar incluye también los documentos anteriores; se recomienda que el contador revise antes las reglas.",
+        "Mejora: Todas las líneas de los asientos automáticos nuevos llevan tercero.",
+        "Mejora: Los saldos a favor de clientes y proveedores se contabilizan en cuentas de anticipos.",
+        "Mejora: Facturación, Compras, Inventario y Liquidación de nómina de EP Web son más cómodos en el teléfono.",
+        "Mejora: Liquidación de nómina en EP Web muestra el total a pagar del periodo.",
+        "Corrección: Las facturas y notas electrónicas con productos excluidos de IVA ya no informan impuesto ni base gravable por esos productos, como exige la DIAN.",
+        "Corrección: Al anular una factura, compra o devolución se reversa su asiento contable.",
+        "Corrección: Las reglas contables predeterminadas ya no reaparecen cuando se cambia su cuenta."
     ],
     "launcher": {
         "version": "1.0.10",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.6/EP-Launcher-Update-v1.0.10-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.7/EP-Launcher-Update-v1.0.10-win-x64.zip"
     }
 }
