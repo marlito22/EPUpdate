@@ -1,30 +1,28 @@
 {
     "mandatory": false,
-    "version": "1.0.12.7",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.7/EP-Update-v1.0.12.7-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.7/EP-Launcher-Setup-v1.0.10-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.7",
+    "version": "1.0.12.8",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.8/EP-Update-v1.0.12.8-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.8/EP-Launcher-Setup-v1.0.10-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.8",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-12-24",
+    "publishedAt": "2026-12-28",
     "notes": [
-        "Nueva: Contabilidad registra automáticamente los movimientos de caja de contado y los anticipos de clientes y proveedores.",
-        "Nueva: Contabilidad registra los abonos de plan separe y de entrega parcial, y los cruza con la factura.",
-        "Nueva: Contabilidad registra las remisiones de entrega parcial y las entradas, salidas, conteos y cierres de inventario con costo.",
-        "Nueva: Reglas contables en EP Web: crear, editar y eliminar (según la licencia).",
-        "Nueva: Informes contables en EP Web, en PDF y Excel: estados financieros, libros y retenciones (según la licencia).",
-        "Nueva: En EP Contable se pueden eliminar reglas contables.",
-        "Nueva: EP Web envía la factura electrónica a la DIAN al pagar y, si queda autorizada, la manda al correo del cliente. Si algo falla, muestra un aviso.",
-        "Mejora: La primera integración contable después de actualizar incluye también los documentos anteriores; se recomienda que el contador revise antes las reglas.",
-        "Mejora: Todas las líneas de los asientos automáticos nuevos llevan tercero.",
-        "Mejora: Los saldos a favor de clientes y proveedores se contabilizan en cuentas de anticipos.",
-        "Mejora: Facturación, Compras, Inventario y Liquidación de nómina de EP Web son más cómodos en el teléfono.",
-        "Mejora: Liquidación de nómina en EP Web muestra el total a pagar del periodo.",
-        "Corrección: Las facturas y notas electrónicas con productos excluidos de IVA ya no informan impuesto ni base gravable por esos productos, como exige la DIAN.",
-        "Corrección: Al anular una factura, compra o devolución se reversa su asiento contable.",
-        "Corrección: Las reglas contables predeterminadas ya no reaparecen cuando se cambia su cuenta."
+        "Nueva: Ajuste en Inventario, en EP y en EP Web: indique la existencia con la que debe quedar el producto y EP registra la diferencia como entrada o salida.",
+        "Nueva: Devoluciones de venta en EP Web, con o sin factura, con devolución de dinero o saldo a favor. La nota crédito electrónica se envía a la DIAN y al correo del cliente.",
+        "Nueva: Devoluciones de compra en EP Web.",
+        "Nueva: Configuración en EP Web: perfil de empresa, apariencia, correo, WhatsApp, recursos de productos y de clientes, y consulta de bases de datos y conexiones.",
+        "Nueva: Multiempresa en EP Web: vincular empresas, probar la conexión, elegir los maestros compartidos y ver el estado de cada empresa.",
+        "Nueva: Al guardar un producto en EP Web se puede sincronizar con las empresas vinculadas.",
+        "Nueva: Plan de cuentas y Conceptos contables en EP Web (según la licencia).",
+        "Nueva: El inicio de sesión de EP Web permite elegir entre los servidores conectados en EP.",
+        "Mejora: Los informes contables de movimientos muestran el documento de origen (por ejemplo la factura, la compra o el gasto) y el tercero.",
+        "Mejora: Hakuna explica las pantallas nuevas de EP Web.",
+        "Corrección: En los Excel de los informes contables de movimientos, las fechas y los valores salen con su formato correcto.",
+        "Seguridad: Guardar la configuración de correo exige el permiso de editar la configuración.",
+        "Seguridad: El registro de errores oculta la clave de sesión del usuario."
     ],
     "launcher": {
         "version": "1.0.10",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.7/EP-Launcher-Update-v1.0.10-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.8/EP-Launcher-Update-v1.0.10-win-x64.zip"
     }
 }
