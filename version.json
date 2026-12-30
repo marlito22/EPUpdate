@@ -1,28 +1,23 @@
 {
     "mandatory": false,
-    "version": "1.0.12.8",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.8/EP-Update-v1.0.12.8-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.8/EP-Launcher-Setup-v1.0.10-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.8",
+    "version": "1.0.12.9",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.9/EP-Update-v1.0.12.9-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.9/EP-Launcher-Setup-v1.0.10-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.9",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
-    "publishedAt": "2026-12-28",
+    "publishedAt": "2026-12-30",
     "notes": [
-        "Nueva: Ajuste en Inventario, en EP y en EP Web: indique la existencia con la que debe quedar el producto y EP registra la diferencia como entrada o salida.",
-        "Nueva: Devoluciones de venta en EP Web, con o sin factura, con devolución de dinero o saldo a favor. La nota crédito electrónica se envía a la DIAN y al correo del cliente.",
-        "Nueva: Devoluciones de compra en EP Web.",
-        "Nueva: Configuración en EP Web: perfil de empresa, apariencia, correo, WhatsApp, recursos de productos y de clientes, y consulta de bases de datos y conexiones.",
-        "Nueva: Multiempresa en EP Web: vincular empresas, probar la conexión, elegir los maestros compartidos y ver el estado de cada empresa.",
-        "Nueva: Al guardar un producto en EP Web se puede sincronizar con las empresas vinculadas.",
-        "Nueva: Plan de cuentas y Conceptos contables en EP Web (según la licencia).",
-        "Nueva: El inicio de sesión de EP Web permite elegir entre los servidores conectados en EP.",
-        "Mejora: Los informes contables de movimientos muestran el documento de origen (por ejemplo la factura, la compra o el gasto) y el tercero.",
-        "Mejora: Hakuna explica las pantallas nuevas de EP Web.",
-        "Corrección: En los Excel de los informes contables de movimientos, las fechas y los valores salen con su formato correcto.",
-        "Seguridad: Guardar la configuración de correo exige el permiso de editar la configuración.",
-        "Seguridad: El registro de errores oculta la clave de sesión del usuario."
+        "Nueva: En EP Web se puede elegir el orden de la lista de productos (recientes, nombre o precio).",
+        "Nueva: El formulario de productos de EP Web incluye marca, presentación, unidad de medida y peso.",
+        "Nueva: EP Web muestra un indicador mientras guarda o genera un documento.",
+        "Mejora: Al sincronizar productos entre empresas se conservan marca, presentación, unidad de medida, peso y talla.",
+        "Mejora: En EP Web los productos también se pueden buscar por su ID.",
+        "Mejora: El inicio de sesión de EP Web muestra la empresa del servidor actual y permite volver a la lista de servidores.",
+        "Mejora: En los informes contables, el asiento manual se identifica con su número.",
+        "Corrección: Al sincronizar proveedores sin razón social se usa el nombre comercial, y no se borra la ubicación que ya tenía el destino."
     ],
     "launcher": {
         "version": "1.0.10",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.8/EP-Launcher-Update-v1.0.10-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.9/EP-Launcher-Update-v1.0.10-win-x64.zip"
     }
 }
