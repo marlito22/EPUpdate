@@ -1,23 +1,23 @@
 {
     "mandatory": false,
-    "version": "1.0.12.9",
-    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.9/EP-Update-v1.0.12.9-win-x64.zip",
-    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.9/EP-Launcher-Setup-v1.0.10-win-x64.exe",
-    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.9",
+    "version": "1.0.12.10",
+    "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.10/EP-Update-v1.0.12.10-win-x64.zip",
+    "installerUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.10/EP-Launcher-Setup-v1.0.10-win-x64.exe",
+    "releaseUrl": "https://github.com/marlito22/EPUpdate/releases/tag/v1.0.12.10",
     "changelogUrl": "https://marlito22.github.io/EPUpdate/cambios.html",
     "publishedAt": "2026-12-30",
     "notes": [
-        "Nueva: En EP Web se puede elegir el orden de la lista de productos (recientes, nombre o precio).",
-        "Nueva: El formulario de productos de EP Web incluye marca, presentación, unidad de medida y peso.",
-        "Nueva: EP Web muestra un indicador mientras guarda o genera un documento.",
-        "Mejora: Al sincronizar productos entre empresas se conservan marca, presentación, unidad de medida, peso y talla.",
-        "Mejora: En EP Web los productos también se pueden buscar por su ID.",
-        "Mejora: El inicio de sesión de EP Web muestra la empresa del servidor actual y permite volver a la lista de servidores.",
-        "Mejora: En los informes contables, el asiento manual se identifica con su número.",
-        "Corrección: Al sincronizar proveedores sin razón social se usa el nombre comercial, y no se borra la ubicación que ya tenía el destino."
+        "Nueva: Confrontación de inventario, en EP y en EP Web: muestra las diferencias entre lo contado y las existencias, y permite imprimirlas y aplicarlas al inventario.",
+        "Nueva: En el conteo de inventario se puede buscar un producto y corregir la cantidad contada.",
+        "Nueva: En EP se puede consultar un cierre de inventario, reimprimir su hoja de conteo y su confrontación, y anularlo.",
+        "Nueva: En Configuración se elige si el conteo muestra lista predictiva, costo y Venta 1.",
+        "Mejora: Cada escaneo del conteo se guarda al instante, y el conteo abierto se retoma al volver a la pantalla.",
+        "Mejora: Varios equipos pueden contar la misma bodega en un solo conteo.",
+        "Mejora: Al aplicar un conteo se elige cuál, en lugar de aplicar siempre el último.",
+        "Seguridad: Capturar, confrontar, cerrar y descartar un conteo exigen los permisos de Herramientas y de crear inventario."
     ],
     "launcher": {
         "version": "1.0.10",
-        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.9/EP-Launcher-Update-v1.0.10-win-x64.zip"
+        "packageUrl": "https://github.com/marlito22/EPUpdate/releases/download/v1.0.12.10/EP-Launcher-Update-v1.0.10-win-x64.zip"
     }
 }
